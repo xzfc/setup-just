@@ -14,7 +14,7 @@ inputs:
 runs:
   using: composite
   steps:
-    - uses: extractions/setup-crate@4993624604c307fbca528d28a3c8b60fa5ecc859 # v1.4.0
+    - uses: xzfc/setup-crate@ea8194c67e10f0c34f8d8aab0391c01e28d8c815
       with:
         repo: casey/just
         version: ${{ inputs.just-version }}
